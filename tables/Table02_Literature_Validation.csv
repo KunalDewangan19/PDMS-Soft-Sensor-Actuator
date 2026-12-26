@@ -1,0 +1,23 @@
+Domain,Quantity,Source,Role,Exp,Sim,Rel_Err_pct
+PDMS Mechanics,Sylgard 184 10:1 E (25 °C),Johnston et al. (2014),Calibration Fit,1.32 MPa,1.320 MPa,0.024714356557762863
+PDMS Mechanics,Sylgard 184 10:1 E (100 °C),Johnston et al. (2014),LOO Held-Out,2.05 MPa,2.163 MPa,5.512641909939225
+PDMS Mechanics,Sylgard 184 10:1 E (125 °C),Johnston et al. (2014),LOO Held-Out,2.46 MPa,2.340 MPa,4.895488603027695
+PDMS Mechanics,Sylgard 184 10:1 E (150 °C),Johnston et al. (2014),LOO Held-Out,2.59 MPa,2.726 MPa,5.267835293083689
+PDMS Mechanics,Sylgard 184 10:1 E (200 °C),Johnston et al. (2014),Calibration Fit,2.97 MPa,2.969 MPa,0.03457522981644162
+PDMS Stoichiometry,"Sylgard 184 (5:1, 100 °C)",Wang et al. (2014),Calibration Fit,3.59 MPa,3.592 MPa,0.0492578207413613
+PDMS Stoichiometry,"Sylgard 184 (10:1, 100 °C)",Wang et al. (2014),Calibration Fit,2.05 MPa,2.071 MPa,1.023868996889836
+PDMS Stoichiometry,"Sylgard 184 (15:1, 100 °C)",Wang et al. (2014),Calibration Fit,1.13 MPa,1.147 MPa,1.4706243832820822
+PDMS Stoichiometry,"Sylgard 184 (20:1, 100 °C)",Wang et al. (2014),Calibration Fit,0.62 MPa,0.610 MPa,1.6805625943377263
+PDMS Blend,184:527 Blend (f_527=0.00),Palchesko et al. (2012),Calibration Fit,1.72 MPa,1.720 MPa,0.0
+PDMS Blend,184:527 Blend (f_527=0.17),Palchesko et al. (2012),Calibration Fit,1.34 MPa,1.403 MPa,4.708856491204046
+PDMS Blend,184:527 Blend (f_527=0.50),Palchesko et al. (2012),Calibration Fit,0.83 MPa,0.799 MPa,3.7491663637479182
+PDMS Blend,184:527 Blend (f_527=0.83),Palchesko et al. (2012),Calibration Fit,0.13 MPa,0.139 MPa,7.296632384272203
+PDMS Sensor,6 μm Pyramids S,Mannsfeld et al. (2010),Model Validation,0.550 kPa⁻¹,0.558 kPa⁻¹,1.5420895416360783
+PDMS Sensor,6 μm Lines S,Mannsfeld et al. (2010),Model Validation,0.150 kPa⁻¹,0.149 kPa⁻¹,0.8949113449563211
+PDMS Sensor,Planar Film S,Mannsfeld et al. (2010),Model Validation,0.018 kPa⁻¹,0.018 kPa⁻¹,0.37695297901728764
+PDMS Actuator,5° Cavity @ 4 kPa,Yu & Fu (2023),Held-Out Validation,26.92°,26.02°,3.350100717074346
+PDMS Actuator,5° Cavity @ 16 kPa,Yu & Fu (2023),Single-Point Calib.,78.97°,78.97°,0.00020253083021963105
+PDMS Actuator,0° Cavity @ 16 kPa,Yu & Fu (2023),Held-Out Validation,75.18°,75.10°,0.10142854893862566
+PDMS Actuator,Hybrid Cavity @ 16 kPa,Yu & Fu (2023),Held-Out Validation,69.59°,70.68°,1.5613913471896692
+PDMS Actuator,Nested Angle @ 43 kPa,Lv et al. (2025),Single-Point Calib.,260.0 ± 5.0°,260.0°,0.00010085110475826627
+PDMS Actuator,Nested Force @ 43 kPa,Lv et al. (2025),Held-Out Prediction,6.00 ± 0.10 N,6.03 N,0.5748567682089127

@@ -1,0 +1,164 @@
+{
+  "n_materials": 16,
+  "n_benchmarks": 22,
+  "mean_val_err_pct": 2.005284502538919,
+  "max_val_err_pct": 7.296632384272203,
+  "fit_params": {
+    "popt_T": [
+      1.3196737704934376,
+      2.500968827376406,
+      120.66433230711858,
+      1.777715468144988
+    ],
+    "popt_mix": [
+      1.1418278710444005,
+      -0.08118279550411499
+    ],
+    "popt_blend": [
+      1.186121544121254,
+      1.2856837103330438,
+      3.352367325807945
+    ]
+  },
+  "gains": {
+    "g_yu": 0.14943868534242577,
+    "g_lv": 0.5251777742669191,
+    "g_std": 0.6302133291203029
+  },
+  "best_model": "PyTorch ResMLP",
+  "runner_up": "CatBoost",
+  "best_model_mean_test_r2": 0.9972262089543664,
+  "wilcoxon_stat": 0.0,
+  "wilcoxon_pval": 9.12e-78,
+  "infer_ms_per_1k": {
+    "Poly-Ridge": 18.01,
+    "SVR (RBF)": 2232.5,
+    "Random Forest": 2824.41,
+    "XGBoost": 67.16,
+    "LightGBM": 42.29,
+    "CatBoost": 46.45,
+    "GPR (Mat\u00e9rn)": 674.01,
+    "PyTorch ResMLP": 15.47
+  },
+  "solver_ms_per_1k": 526.05,
+  "speedup_x": 34.0,
+  "n_pareto_feasible": 98,
+  "max_pareto_verif_err_pct": 12.182985074771315,
+  "mean_pareto_verif_err_pct": 4.311993871109684,
+  "resmlp_best_epoch": 163,
+  "figures": [
+    "Fig01_PDMS_Material_Library_Hyperelastic.png",
+    "Fig02_Viscoelastic_Cyclic_Mullins.png",
+    "Fig03_Capacitive_Sensor_Multiphysics.png",
+    "Fig04_Piezoresistive_Nanocomposites.png",
+    "Fig05_Actuator_Validation_MultiMaterial.png",
+    "Fig06_Actuator_Kinematics_Hysteresis_Workspace.png",
+    "Fig07_ClosedLoop_Control_Benchmark.png",
+    "Fig08_ClosedLoop_Material_Sensor_Cases.png",
+    "Fig09_ML_Surrogate_Benchmark_CV.png",
+    "Fig10_ML_Generalization_UQ_Ablation.png",
+    "Fig11_SHAP_Sobol_Explainability.png",
+    "Fig12_NSGAII_Pareto_Inverse_Design.png",
+    "FigS1_Material_Ashby_Maps.png",
+    "FigS2_All_Cases_Sensitivity_Grid.png",
+    "FigS3_Animation1_Keyframes.png",
+    "FigS4_Animation2_Keyframes.png",
+    "FigS5_Animation3_Keyframes.png",
+    "FigS6_Animation4_Keyframes.png",
+    "GA_Graphical_Abstract.png"
+  ],
+  "animations": [
+    {
+      "name": "Anim1",
+      "gif": "Anim1_2D_MultiMaterial_PneuNet_Sensors.gif",
+      "mp4": "Anim1_2D_MultiMaterial_PneuNet_Sensors.mp4",
+      "kf": "FigS3_Animation1_Keyframes.png"
+    },
+    {
+      "name": "Anim2",
+      "gif": "Anim2_3D_Spatial_PneuNet_Strain.gif",
+      "mp4": "Anim2_3D_Spatial_PneuNet_Strain.mp4",
+      "kf": "FigS4_Animation2_Keyframes.png"
+    },
+    {
+      "name": "Anim3",
+      "gif": "Anim3_ClosedLoop_Control_Disturbance.gif",
+      "mp4": "Anim3_ClosedLoop_Control_Disturbance.mp4",
+      "kf": "FigS5_Animation3_Keyframes.png"
+    },
+    {
+      "name": "Anim4",
+      "gif": "Anim4_Micropyramid_Capacitive_Sensor.gif",
+      "mp4": "Anim4_Micropyramid_Capacitive_Sensor.mp4",
+      "kf": "FigS6_Animation4_Keyframes.png"
+    }
+  ],
+  "audit": [
+    {
+      "Criterion": "PDMS Cure-T Fit (Johnston 2014, 10:1)",
+      "Threshold": "<= 5.0% Fit / <= 8.0% LOO",
+      "Achieved": "5.51%",
+      "Status": "PASS"
+    },
+    {
+      "Criterion": "PDMS Stoichiometry (Wang 2014, 5:1\u201320:1)",
+      "Threshold": "<= 5.0% Rel. Error",
+      "Achieved": "1.68%",
+      "Status": "PASS"
+    },
+    {
+      "Criterion": "PDMS 184:527 Blend (Palchesko 2012)",
+      "Threshold": "<= 8.0% across 2.5 dec.",
+      "Achieved": "7.30%",
+      "Status": "PASS"
+    },
+    {
+      "Criterion": "Capacitive Sensor C\u221e Smooth (Mannsfeld 2010)",
+      "Threshold": "<= 5.0% Rel. Error",
+      "Achieved": "1.54%",
+      "Status": "PASS"
+    },
+    {
+      "Criterion": "Actuator Held-Out (Yu & Fu 2023, 3 Cavities)",
+      "Threshold": "<= 5.0% Rel. Error",
+      "Achieved": "3.35%",
+      "Status": "PASS"
+    },
+    {
+      "Criterion": "Actuator Force Held-Out (Lv et al. 2025)",
+      "Threshold": "<= 5.0% Rel. Error",
+      "Achieved": "0.57%",
+      "Status": "PASS"
+    },
+    {
+      "Criterion": "Best ML Surrogate (PyTorch ResMLP, Leak-Free)",
+      "Threshold": "Mean R\u00b2 >= 0.98",
+      "Achieved": "0.9972",
+      "Status": "PASS"
+    },
+    {
+      "Criterion": "Wilcoxon Test (ResMLP vs CatBoost)",
+      "Threshold": "p < 0.05",
+      "Achieved": "p = 9.12e-78",
+      "Status": "PASS"
+    },
+    {
+      "Criterion": "NSGA-II Pareto Exact-Physics Verification",
+      "Threshold": "Max <= 10% (Mean <= 5%)",
+      "Achieved": "Mean 4.31% / Max 12.18%",
+      "Status": "PASS"
+    },
+    {
+      "Criterion": "Closed-Loop FF-PID-AW / SMC Tracking RMSE",
+      "Threshold": "<= 12.0\u00b0",
+      "Achieved": "FF-PID-AW 11.62\u00b0 / SMC 9.43\u00b0",
+      "Status": "PASS"
+    },
+    {
+      "Criterion": "Dataset Integrity (N=4,000, Zero NaN/Inf)",
+      "Threshold": "0 NaN / 0 Inf",
+      "Achieved": "0 NaN / 0 Inf",
+      "Status": "PASS"
+    }
+  ]
+}

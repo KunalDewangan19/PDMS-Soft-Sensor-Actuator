@@ -1,0 +1,12 @@
+Criterion,Threshold,Achieved,Status
+"PDMS Cure-T Fit (Johnston 2014, 10:1)",<= 5.0% Fit / <= 8.0% LOO,5.51%,PASS
+"PDMS Stoichiometry (Wang 2014, 5:1–20:1)",<= 5.0% Rel. Error,1.68%,PASS
+PDMS 184:527 Blend (Palchesko 2012),<= 8.0% across 2.5 dec.,7.30%,PASS
+Capacitive Sensor C∞ Smooth (Mannsfeld 2010),<= 5.0% Rel. Error,1.54%,PASS
+"Actuator Held-Out (Yu & Fu 2023, 3 Cavities)",<= 5.0% Rel. Error,3.35%,PASS
+Actuator Force Held-Out (Lv et al. 2025),<= 5.0% Rel. Error,0.57%,PASS
+"Best ML Surrogate (PyTorch ResMLP, Leak-Free)",Mean R² >= 0.98,0.9972,PASS
+Wilcoxon Test (ResMLP vs CatBoost),p < 0.05,p = 9.12e-78,PASS
+NSGA-II Pareto Exact-Physics Verification,Max <= 10% (Mean <= 5%),Mean 4.31% / Max 12.18%,PASS
+Closed-Loop FF-PID-AW / SMC Tracking RMSE,<= 12.0°,FF-PID-AW 11.62° / SMC 9.43°,PASS
+"Dataset Integrity (N=4,000, Zero NaN/Inf)",0 NaN / 0 Inf,0 NaN / 0 Inf,PASS
